@@ -3,6 +3,7 @@
   lib,
   pkgs,
   link,
+  host,
   ...
 }:
 let
@@ -27,6 +28,11 @@ let
 in
 {
   home.file.".claude/scripts".source = link "claude/scripts";
+
+  # Global agent instructions (persona and pointer to this repo), personal only.
+  home.file."AGENTS.md" = lib.mkIf (host.profile == "personal") {
+    source = link "claude/AGENTS.personal.md";
+  };
 
   my.skills = lib.genAttrs skills (name: link "claude/skills/${name}");
 

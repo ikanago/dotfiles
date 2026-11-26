@@ -20,6 +20,7 @@ in
     cmake
     deno
     duckdb
+    elan
     exiftool
     fd
     gnupg
@@ -42,6 +43,7 @@ in
     tfenv
     tflint
     shfmt
+    tmux
     tokei
     yq-go
     yubikey-manager
