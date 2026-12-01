@@ -37,7 +37,6 @@ vim.api.nvim_create_autocmd("CursorHold", {
 })
 
 local servers = {
-    "clangd",
     "gopls",
     "lua_ls",
     "rust_analyzer",
