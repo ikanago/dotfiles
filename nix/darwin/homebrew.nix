@@ -16,8 +16,8 @@
       "laishulu/homebrew/macism"
     ];
     casks = [
-      "alt-tab"
       "bitwarden"
+      "claude"
       "clipy"
       "ghostty"
       "obsidian"
