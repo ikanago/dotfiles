@@ -8,7 +8,10 @@ let
   cfg = config.my.host;
 in
 {
-  imports = [ ./homebrew.nix ];
+  imports = [
+    ./homebrew.nix
+    ./macos.nix
+  ];
 
   options.my.host = {
     profile = lib.mkOption {

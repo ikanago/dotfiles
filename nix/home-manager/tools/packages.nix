@@ -18,6 +18,7 @@ in
     bat
     cloudflared
     cmake
+    curl
     deno
     duckdb
     elan
