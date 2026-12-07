@@ -20,6 +20,7 @@
       "claude"
       "clipy"
       "ghostty"
+      "herdr-app"
       "obsidian"
       "orbstack"
       "raycast"

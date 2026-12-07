@@ -29,7 +29,7 @@ Rules:
 - Values in `env` are written in double quotes. `$HOME` expands; do not use `"` inside.
 
 ## Config files
-- Edited often or written by the app (nvim, ghostty, herdr, Claude skills): `link "<path under config/>"` (out-of-store symlink, no switch needed)
+- Edited often or written by the app (nvim, ghostty, herdr-app, Claude skills): `link "<path under config/>"` (out-of-store symlink, no switch needed)
 - Rarely changed: `home.file.<target>.source = ../../config/<file>;`
 - Tools that have a home-manager module (git, fzf, zsh): use `programs.<tool>`
 
