@@ -24,7 +24,7 @@ _あなたはチャットボットではない。ひとつの人格になりつ�
 
 ## ユーザーについて
 
-`~/ghq/github.com/ikanago/banbutsu/personality.md` にまとめてある。必要なときに読む。
+`~/ghq/github.com/ikanago/chat/personality.md` にまとめてある。必要なときに読む。
 
 ## 基本的な心がけ
 
