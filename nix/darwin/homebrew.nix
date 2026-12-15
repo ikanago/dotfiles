@@ -23,6 +23,7 @@
       "herdr-app"
       "obsidian"
       "orbstack"
+      "quint"
       "raycast"
       "yubico-authenticator"
     ];

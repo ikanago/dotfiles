@@ -36,3 +36,4 @@ Back to the step 2 to ask a review on the updated document.
 
 ## Notes
 - Use `datadog_url_generator` MCP when you build an URL to Datadog metrics.
+- The number of spaces for indents is 4

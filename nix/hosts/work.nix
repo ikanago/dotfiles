@@ -17,6 +17,9 @@
       trusted = true;
     }
   ];
+  homebrew.casks = [
+    "codex"
+  ];
   homebrew.brews = [
     "atlassian/acli/acli"
     "displayplacer"
