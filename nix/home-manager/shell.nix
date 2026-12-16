@@ -48,6 +48,8 @@ in
       path = ''printf '%b\n' "''${PATH//:/\\n}"'';
     };
     init = ''
+      # Drop AI-only settings inherited from a non-TTY parent shell (see my.ai.env).
+      unset GIT_PAGER GIT_EDITOR VISUAL
       export GPG_TTY=$(tty)
 
       # mkdir and cd simultaneously
