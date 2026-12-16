@@ -14,6 +14,7 @@
       "git"
       # Input source switcher used by nvim (auto-input-switch.lua)
       "laishulu/homebrew/macism"
+      "quint"
     ];
     casks = [
       "bitwarden"
@@ -23,7 +24,6 @@
       "herdr-app"
       "obsidian"
       "orbstack"
-      "quint"
       "raycast"
       "yubico-authenticator"
     ];
