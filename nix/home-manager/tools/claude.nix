@@ -23,7 +23,7 @@ let
     "~/Library/Caches/uv"
   ];
   skills = builtins.attrNames (
-    lib.filterAttrs (_: type: type == "directory") (builtins.readDir ../../../config/claude/skills)
+    lib.filterAttrs (_: type: type == "directory") (builtins.readDir ../../../config/agents/skills)
   );
 in
 {
@@ -34,7 +34,7 @@ in
     source = link "claude/AGENTS.personal.md";
   };
 
-  my.skills = lib.genAttrs skills (name: link "claude/skills/${name}");
+  my.skills = lib.genAttrs skills (name: link "agents/skills/${name}");
 
   home.activation.claudePermissions = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
     if [[ ! -v DRY_RUN ]]; then
