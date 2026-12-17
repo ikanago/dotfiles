@@ -1,5 +1,4 @@
 {
-  pkgs,
   host,
   link,
   ...
@@ -8,9 +7,7 @@ let
   profileConfig = if host.profile == "work" then "git/config.work" else "git/config.personal";
 in
 {
-  # git itself is installed via Homebrew (nix/darwin/homebrew.nix).
-  home.packages = [ pkgs.gh ];
-
+  # git and gh are installed via Homebrew (nix/darwin/homebrew.nix).
   xdg.configFile = {
     "git/config".source = link profileConfig;
     "git/config.common".source = link "git/config.common";

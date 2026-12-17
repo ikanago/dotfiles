@@ -8,7 +8,7 @@
 	sslCAInfo = /etc/nix/ca-bundle-with-cloudflare.crt
 [credential "https://github.com"]
 	helper = 
-	helper = !/nix/store/04jsqp9qa8lnkyaa89d3bqbg3gzxhk0g-gh-2.106.0/bin/.gh-wrapped auth git-credential
+	helper = !/opt/homebrew/bin/gh auth git-credential
 [credential "https://gist.github.com"]
 	helper = 
-	helper = !/nix/store/04jsqp9qa8lnkyaa89d3bqbg3gzxhk0g-gh-2.106.0/bin/.gh-wrapped auth git-credential
+	helper = !/opt/homebrew/bin/gh auth git-credential

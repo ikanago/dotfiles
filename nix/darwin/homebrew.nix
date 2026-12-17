@@ -11,6 +11,7 @@
       "laishulu/homebrew"
     ];
     brews = [
+      "gh"
       "git"
       # Input source switcher used by nvim (auto-input-switch.lua)
       "laishulu/homebrew/macism"
@@ -24,7 +25,6 @@
       "herdr-app"
       "obsidian"
       "orbstack"
-      "raycast"
       "yubico-authenticator"
     ];
   };
