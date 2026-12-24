@@ -24,6 +24,9 @@
     "atlassian/acli/acli"
     "displayplacer"
     "grep" # GNU grep as ggrep, egrep, fgrep
+    # Solargraph's Psych and rbenv Ruby's OpenSSL extensions link to Homebrew paths.
+    "libyaml"
+    "openssl@3"
   ];
   # nix-darwin's services.karabiner-elements targets pre-15.x layout (missing LaunchAgents).
   environment.systemPackages = [

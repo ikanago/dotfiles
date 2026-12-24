@@ -14,7 +14,11 @@ bootstrap:
 
 # Update flake.lock and Homebrew casks
 update:
+    @if token=$(gh auth token --hostname github.com 2>/dev/null); then \
+        export NIX_CONFIG="$(printf '%s\n' "${NIX_CONFIG:-}" "extra-access-tokens = github.com=$token")"; \
+    fi; \
     nix flake update
+    brew upgrade
     brew upgrade --cask
 
 fmt:
