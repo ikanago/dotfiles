@@ -6,6 +6,7 @@
   };
 
   homebrew.casks = [
+    "claude-duet"
     "discord"
     "docker-desktop"
     "eqmac"

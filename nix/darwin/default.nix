@@ -68,7 +68,7 @@ in
 
     fonts.packages = with pkgs.nerd-fonts; [
       _0xproto
-      monaspace
+      monaspice
     ];
 
     home-manager = {
